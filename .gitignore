@@ -132,3 +132,7 @@ dist
 esm
 cjs
 .vercel
+
+# Playwright
+test-results/
+playwright-report/
